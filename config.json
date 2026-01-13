@@ -1,0 +1,33 @@
+{
+    "agent" : {
+        "pollIntervalMs": 5000,
+        "targetUrl" : "http://localhost:4000"
+    },
+
+    "thresholds": {
+        "latency" : {
+            "warning": 100,
+            "critical" : 200 
+        },
+        "errorRate" : {
+            "warning": 5,
+            "critical" : 10
+        }, 
+        "memory": {
+            "warning": 400,
+            "critical": 500
+        }
+    },
+
+    "llm": {
+        "model" : "llama3.1",
+        "enabled": true,
+        "timeoutMs" : 3000
+    }, 
+    
+    "actions": {
+    "cooldownMinutes": 5,
+    "maxRestartsPerHour": 3
+  }
+
+}
